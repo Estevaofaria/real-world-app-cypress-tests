@@ -1,0 +1,20 @@
+
+const user = require('../fixtures/users.json')
+
+describe('Transaction History - New User', () => {
+  it('should display an empty state when there are no transactions', () => {
+    cy.visit('/signup')
+
+    cy.signup({
+      ...user.newUser,
+      username: `novo_${Date.now()}`
+    })
+
+    cy.completeOnboarding(user.bankAccount)
+
+    cy.get('[data-test="nav-personal-tab"]').click()
+
+    cy.get('[data-test="empty-list-header"]')
+      .should('contain', 'No Transactions')
+  })
+})

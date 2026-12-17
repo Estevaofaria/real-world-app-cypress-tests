@@ -1,0 +1,19 @@
+{
+  "name": "real-world-app-cypress-tests",
+  "version": "1.0.0",
+  "description": "Automação de testes E2E com Cypress no Real World App (curso Guardião da Qualidade).",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open"
+  },
+  "keywords": [
+    "cypress",
+    "e2e-testing",
+    "qa-automation",
+    "test-automation"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^16.6.0"
+  }
+}

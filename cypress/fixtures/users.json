@@ -1,0 +1,20 @@
+{
+  "valid": {
+    "username": "Heath93",
+    "password": "s3cret"
+  },
+  "invalid": {
+    "username": "usuario_inexistente",
+    "password": "senhaerrada"
+  },
+  "newUser": {
+    "firstName": "Maria",
+    "lastName": "Silva",
+    "password": "s3cret"
+  },
+  "bankAccount": {
+    "bankName": "Banco Teste",
+    "routingNumber": "123456789",
+    "accountNumber": "987654321"
+  }
+}
